@@ -1,0 +1,14 @@
+@import '@/styles/_main';
+
+.link {
+  color: $color-white2;
+  font-weight: 400;
+
+  &:hover {
+    color: $color-pink1;
+  }
+}
+
+.linkIsActive {
+  color: $color-pink1;
+}

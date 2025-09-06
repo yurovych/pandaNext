@@ -1,0 +1,52 @@
+@import '@/styles/_main';
+
+.headerWrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 80px;
+    background: $gradient-black-violet;
+}
+
+.header {
+    margin-inline: auto;
+    width: $max-content-width;
+    max-width: $max-content-width;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    grid-column: 1 / -1;
+
+    &__right {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        height: 100%;
+    }
+
+    &__socialIco {
+        height: 36px;
+        width: 36px;
+        display: flex;
+        align-items: center;
+    }
+
+    &__link {
+        cursor: pointer;
+        color: $color-white2;
+        font-weight: 400;
+        font-size: 18px;
+        text-align: center;
+        width: 150px;
+        border: 1px solid $color-white1;
+
+        &:hover {
+            color: $color-pink1;
+        }
+    }
+}
+
+.navigationWrapper {
+    display: flex;
+    gap: 68px;
+}
